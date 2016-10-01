@@ -240,8 +240,8 @@ exampleSocket.close();
 여기까지 웹소켓이 무엇인지 감을 잡을 수 있었을 겁니다. 하지만 sub-protocool에 대한 설명은 확실히 감이 잡히진 않는 군요.  
 [JavaScript and WebSockets: using specific protocol](http://stackoverflow.com/questions/7363095/javascript-and-websockets-using-specific-protocol?answertab=votes#tab-top)
 이 것이 약간 도움이 될지 모르겠습니다. 또한 한가지 떠오르는 것은 웹소켓 보안에 대한 것과 서버 쪽 구성 일 것입니다.
-서버 쪽에 대해서는 두가지의 구현을 보겠습니다.하나는 [nodejs 웹소켓 서버]() 과 [spring boot 웹 소켓 서버]()을 보겠습니다. 
-웹소켓 보안 관련해서는 [웹소켓 보안]()
+서버 쪽에 대해서는 두가지의 구현을 보겠습니다.하나는 [[nodejs 웹소켓 서버]] 과 [[spring boot 웹 소켓 서버]]을 보겠습니다. 
+웹소켓 보안 관련해서는 [[웹소켓 보안]]
    
 # 출처
 * [WebSocket과 Socket.io](http://d2.naver.com/helloworld/1336)
